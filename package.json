@@ -1,0 +1,29 @@
+{
+  "name": "ninja-thing",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@pixi/spine-pixi": "^2.1.1",
+    "css-loader": "^7.1.2",
+    "gsap": "^3.13.0",
+    "howler": "^2.2.4",
+    "pixi.js": "^8.14.3",
+    "set-random-interval": "^1.1.0",
+    "style-loader": "^4.0.0",
+    "three": "^0.181.2",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.103.0"
+  }
+}
